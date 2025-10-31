@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios</title>
+</head>
+<body style="background-color: rgb(255, 255, 255);">
+    
+    <h1 style="text-align: center; margin-top: 50px;">
+        Formularios en HTML
+    </h1>
+    <!-- FORMULARIOen html -->
+    <form method="get" id="Formulario" action="index.js"><!-- obtener datos sin modificar nada en la base de datos -->
+        
+    </form>
+    
+    <form method="post" id="Formulario2" action="index.js"><!--obtener datos, enviarlos y modificarlos en la base de datos-->
+        <fieldset style="width: 600px;"><!-- Un marco para nuestro formulario -->
+
+            <legend>Datos personales</legend><!-- el titulo del formulario: info para el user -->
+
+            <label for="nombre">Nombre: </label>
+            <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="30" placeholder="Pepe perez" requiered><!-- datos alfanuméricos -->
+
+            <br>
+
+            <label for="Edad">Edad: </label>
+            <input type="number" id="Edad" min="1" max="100" placeholder="21" required><!-- datos numéricos -->
+
+            <br>
+
+            <label for="Email">Email: </label>
+            <input type="email" id="Email" name="Email" placeholder="pepeperez@example.com" required
+                   pattern="[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"><!-- datos tipo email -->
+                
+            <br>
+
+            <label for="password">password: </label>            
+            <input type="password" id="password" name="password" required minlength="6" maxlength="16"><!-- datos tipo contraseña -->
+
+            <br>
+
+            <label for="comentario">comentario: </label>
+            <textarea id="comentario" name="comentario" cols="30" rows="10" placeholder="Escribe aquí tu comentario...">
+
+            </textarea><!-- área de texto para comentarios -->
+
+            <br>
+
+            <button type="submit"><!-- rol del botón: enviar datos -->
+                Enviar datos
+            </button>
+            <br>
+            <button type="reset">
+                Borrar datos
+            </button>
+            <br>
+            <button type="button">
+                <a href="./home.html">inicio</a>
+            </button>
+            <br>
+            <input type="submit" value="soy un boton tipo input"><!-- otra forma de crear un botón de envío -->
+            <br>
+            <input type="reset" value="soy un boton tipo input para borrar"><!-- otra forma de crear un botón de borrado -->
+        </fieldset>
+        </form>
+
+</body>
+</html>
